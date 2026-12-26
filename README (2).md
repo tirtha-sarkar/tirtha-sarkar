@@ -40,28 +40,57 @@ I enjoy turning ideas into practical solutions, building digital experiences, ex
 
 ---
 
-## 🌐 My Personal Portfolio
+
+---
+
+## 🌐 Explore My Personal Portfolio
 
 <div align="center">
 
-  <h3>Explore My Digital Journey 🚀</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=65D6CE&center=true&vCenter=true&width=600&lines=Welcome+to+My+Digital+World!;Discover+My+Skills+%26+Projects;Explore+My+Certificates+%26+Journey" alt="Animated Portfolio Introduction" />
+
+  <br/>
 
   <p>
-    Discover my skills, academic background, projects,
-    certifications and creative work through my personal portfolio.
+    <strong>A Closer Look at Who I Am and What I Create.</strong>
+  </p>
+
+  <p>
+    Explore my personal portfolio to discover my academic background,
+    technical skills, programming languages, areas of expertise,
+    projects, certifications and professional learning journey.
+  </p>
+
+  <p>
+    Designed to showcase my journey as a
+    <strong> CSE Student, Aspiring Full-Stack Developer,
+    Digital Marketer and Creative Professional.</strong>
   </p>
 
   <br/>
 
   <a href="https://tirtha-sarkar.github.io/tirtha-sarkar/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore My Portfolio"/>
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_WEBSITE-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore My Personal Website"/>
   </a>
 
   <br/><br/>
 
-  <sub>💻 Code · 📈 Create · 🎨 Innovate · 🚀 Grow</sub>
+  <a href="https://tirtha-sarkar.github.io/tirtha-sarkar/">
+    <img src="https://img.shields.io/badge/ABOUT_ME-0D9488?style=flat-square"/>
+    <img src="https://img.shields.io/badge/EDUCATION-2563EB?style=flat-square"/>
+    <img src="https://img.shields.io/badge/SKILLS-7C3AED?style=flat-square"/>
+    <img src="https://img.shields.io/badge/CERTIFICATES-D97706?style=flat-square"/>
+    <img src="https://img.shields.io/badge/PROJECTS-DB2777?style=flat-square"/>
+    <img src="https://img.shields.io/badge/CONTACT-0891B2?style=flat-square"/>
+  </a>
+
+  <br/><br/>
+
+  <sub>💻 Learn · Build · Create · Innovate · Grow</sub>
 
 </div>
+
+---
 
 ---
 
