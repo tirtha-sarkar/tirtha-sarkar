@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:7C3AED&height=210&section=header&text=TIRTHA%20BABU%20SARKAR&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Digital%20Marketer%20%7C%20E-commerce%20Specialist&descAlignY=60&descSize=16&animation=fadeIn" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Development;Digital+Marketing+%26+SEO;WordPress+%26+Shopify;Building%2C+Learning+%26+Growing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Development;Digital+Marketing+%26;WordPress+%26+Shopify;Building%2C+Learning+%26+Growing" alt="Typing SVG" />
 </a>
 
 <p>
@@ -125,12 +125,56 @@ My primary focus is **Full-Stack Web Development**. I enjoy building modern, res
 - 🔧 Web Applications & Projects
 - 🚀 Continuous Learning & Development
 
+  
+---
+
+## 📸 Photography & Visual Storytelling
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3000&pause=1000&color=65D6CE&center=true&vCenter=true&width=650&lines=Capturing+Moments%2C+Telling+Stories;Street+Photography+%7C+Documentary+Photography;Bangladesh+Through+My+Lens" alt="Photography Animation"/>
+
+  <br/>
+
+  <h3>Through My Lens, A Story Unfolds.</h3>
+
+  <p>
+    <strong>I am Tirtha Sarkar, a passionate street and documentary photographer from Bangladesh.</strong>
+  </p>
+
+  <p>
+    I love capturing authentic moments, everyday life, human emotions,
+    local culture and the beauty of ordinary places.
+    My photography is about observing life, preserving stories
+    and sharing perspectives through images.
+  </p>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/CAMERA-Sony%20A7%20III-181717?style=for-the-badge&logo=sony&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LENS-85mm-0D9488?style=for-the-badge"/>
+
+  <br/><br/>
+
+  <a href="https://www.pexels.com/@tirtha-babu-sarkar-2161995815/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PHOTOGRAPHY-05A081?style=for-the-badge&logo=pexels&logoColor=white" alt="View My Photography on Pexels"/>
+  </a>
+
+  <br/><br/>
+
+  <sub>📷 See. Feel. Remember. | Bangladesh to the World 🌍</sub>
+
+</div>
+
+---
+
+
 ### 📈 Digital Marketing
 
 I also have experience and interest in **digital marketing and online growth strategies**.
 
-- 🔎 SEO
 - 📢 Facebook & Instagram Ads
+- 📢 Google Ads
 - 📱 Social Media Marketing
 - 📊 Campaign Management
 - 🎯 Online Marketing Strategy
@@ -158,7 +202,7 @@ I'm developing my professional freelancing journey through:
 Beyond technology, I enjoy creative and visual work.
 
 - 🎨 Graphic Design
-- 📷 Photography
+- 📷 Photography (sony a7iii with 85mm lens)
 - 🖼️ Visual Content Creation
 - 🎬 Creative Storytelling
 
@@ -234,7 +278,30 @@ A record of completed courses and professional development programs. New certifi
   </tr>
 </table>
 
-### Certificate 02 — Soft Skills Development
+
+### Certificate 02 — Photography & Videography
+
+<table>
+  <tr>
+    <td width="155" align="center" valign="middle">
+      <img src=""C:\Users\Tirtha\Downloads\file_000000004cac92119b5c06d702ba621d.png"" alt="Shuttercraft Academy"/>
+      <br/><br/>
+      <sub><b>AUG 21, 2024</b></sub>
+    </td>
+    <td valign="top">
+      **Photography & Videography Professional Course**<br/>
+      <sub>Organization: Shuttercraft Academy</sub><br/>
+      <sub>Program: Professional Photography & Videography Training</sub><br/>
+      <sub>Duration: 2 Months</sub><br/>
+      <sub>Batch: 02</sub><br/>
+      <sub>Certificate Ref: `ACD/2044`</sub><br/>
+      <sub>Completion Date: 21 August 2024</sub>
+    </td>
+  </tr>
+</table>
+
+
+### Certificate 03 — Soft Skills Development
 
 <table>
   <tr>
@@ -314,24 +381,27 @@ I enjoy applying what I learn through practical projects and experiments.
 
 ---
 
-## 📊 GitHub Overview
-
-<div align="center">
-
 
 ## 📊 GitHub Overview
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tirtha-sarkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Tirtha's GitHub Stats" />
+  <img height="165"
+       src="https://github-stats-extended.vercel.app/api?username=tirtha-sarkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+       alt="Tirtha's GitHub Statistics" />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtha-sarkar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165"
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=tirtha-sarkar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+       alt="Top Programming Languages" />
 
   <br/><br/>
 
-  <img width="90%" src="https://streak-stats.demolab.com?user=tirtha-sarkar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img width="90%"
+       src="https://streak-stats.demolab.com?user=tirtha-sarkar&theme=tokyonight&hide_border=true"
+       alt="GitHub Contribution Streak" />
 
 </div>
+
 
 
 ---
