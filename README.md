@@ -284,7 +284,7 @@ A record of completed courses and professional development programs. New certifi
 <table>
   <tr>
     <td width="155" align="center" valign="middle">
-      <img src=""C:\Users\Tirtha\Downloads\file_000000004cac92119b5c06d702ba621d.png"" alt="Shuttercraft Academy"/>
+      <img src="https://img.shields.io/badge/SHUTTERCRAFT-ACADEMY-C99A20?style=for-the-badge" alt="Shuttercraft Academy"/>
       <br/><br/>
       <sub><b>AUG 21, 2024</b></sub>
     </td>
