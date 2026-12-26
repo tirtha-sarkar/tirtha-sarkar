@@ -38,6 +38,21 @@ I enjoy turning ideas into practical solutions, building digital experiences, ex
 
 ---
 
+## 🌐 My Personal Portfolio
+
+<div align="center">
+
+  <a href="https://tirtha-sarkar.github.io/Personal-Portfolio-Website/">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/>
+  </a>
+
+  <p>
+    Explore my skills, education, projects,
+    certificates and professional journey.
+  </p>
+
+</div>
+
 ## 🎓 Education
 
 <table>
