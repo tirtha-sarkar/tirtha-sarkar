@@ -128,6 +128,44 @@ My primary focus is **Full-Stack Web Development**. I enjoy building modern, res
   
 ---
 
+### 📈 Digital Marketing
+
+I also have experience and interest in **digital marketing and online growth strategies**.
+
+- 📢 Facebook & Instagram Ads
+- 📢 Google Ads
+- 📱 Social Media Marketing
+- 📊 Campaign Management
+- 🎯 Online Marketing Strategy
+
+### 🛒 E-commerce
+
+I work with tools and technologies for building and growing online businesses.
+
+- WordPress
+- Shopify
+- E-commerce Website Development
+- Online Store Setup
+
+### 💼 Freelancing
+
+I'm developing my professional freelancing journey through:
+
+- Fiverr & Upwork
+- Client Communication
+- Web Development Services
+- Digital Marketing Services
+
+### 🎨 Creative Work
+
+Beyond technology, I enjoy creative and visual work.
+
+- 🎨 Graphic Design
+- 📷 Photography 
+- 🖼️ Visual Content Creation
+- 🎬 Creative Storytelling
+
+---
 ## 📸 Photography & Visual Storytelling
 
 <div align="center">
@@ -165,46 +203,6 @@ My primary focus is **Full-Stack Web Development**. I enjoy building modern, res
   <sub>📷 See. Feel. Remember. | Bangladesh to the World 🌍</sub>
 
 </div>
-
----
-
-
-### 📈 Digital Marketing
-
-I also have experience and interest in **digital marketing and online growth strategies**.
-
-- 📢 Facebook & Instagram Ads
-- 📢 Google Ads
-- 📱 Social Media Marketing
-- 📊 Campaign Management
-- 🎯 Online Marketing Strategy
-
-### 🛒 E-commerce
-
-I work with tools and technologies for building and growing online businesses.
-
-- WordPress
-- Shopify
-- E-commerce Website Development
-- Online Store Setup
-
-### 💼 Freelancing
-
-I'm developing my professional freelancing journey through:
-
-- Fiverr & Upwork
-- Client Communication
-- Web Development Services
-- Digital Marketing Services
-
-### 🎨 Creative Work
-
-Beyond technology, I enjoy creative and visual work.
-
-- 🎨 Graphic Design
-- 📷 Photography (sony a7iii with 85mm lens)
-- 🖼️ Visual Content Creation
-- 🎬 Creative Storytelling
 
 ---
 
