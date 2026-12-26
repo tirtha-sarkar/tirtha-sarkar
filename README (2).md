@@ -261,14 +261,21 @@ I enjoy applying what I learn through practical projects and experiments.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tirtha-sarkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtha-sarkar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<br/>
+## 📊 GitHub Overview
 
-<img width="90%" src="https://streak-stats.demolab.com?user=tirtha-sarkar&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tirtha-sarkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Tirtha's GitHub Stats" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tirtha-sarkar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+  <br/><br/>
+
+  <img width="90%" src="https://streak-stats.demolab.com?user=tirtha-sarkar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
+
 
 ---
 
