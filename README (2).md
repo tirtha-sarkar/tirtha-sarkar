@@ -53,7 +53,7 @@ I enjoy turning ideas into practical solutions, building digital experiences, ex
 
   <br/>
 
-  <a href="https://tirtha-sarkar.github.io/Personal-Portfolio-Website/">
+  <a href="https://tirtha-sarkar.github.io/tirtha-sarkar/">
     <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore My Portfolio"/>
   </a>
 
