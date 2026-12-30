@@ -276,8 +276,26 @@ A record of completed courses and professional development programs. New certifi
   </tr>
 </table>
 
+### Certificate 02 — Introduction to HTML
 
-### Certificate 02 — Photography & Videography
+<table>
+  <tr>
+    <td width="155" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/SIMPLILEARN-FF6D00?style=for-the-badge&logo=simplilearn&logoColor=white" alt="Simplilearn"/>
+      <br/><br/>
+      <sub><b>29 December 2026</b></sub>
+    </td>
+    <td valign="top">
+      <b>Introduction to HTML</b><br/>
+      <sub>Organization: Simplilearn</sub><br/>
+      <sub>Certificate Holder: Tirtha Babu Sarkar</sub><br/>
+      <sub>Certificate Code: 11228380</sub><br/>
+      <a href="https://simpli-web.app.link/e/RSK4Gr4Qg9b">Verify Certificate ↗</a>
+    </td>
+  </tr>
+</table>
+
+### Certificate 03 — Photography & Videography
 
 <table>
   <tr>
@@ -299,7 +317,7 @@ A record of completed courses and professional development programs. New certifi
 </table>
 
 
-### Certificate 03 — Soft Skills Development
+### Certificate 04 — Soft Skills Development
 
 <table>
   <tr>
